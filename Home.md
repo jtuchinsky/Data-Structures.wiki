@@ -1,3 +1,4 @@
-# Welcome to the Data-Structures wiki!
+# Welcome to the Data Structures wiki!
+
 
 
